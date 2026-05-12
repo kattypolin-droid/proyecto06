@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto 4 - Pacientes</title>
+
+<style>
+body{font-family:Arial;background:#f2f2f2;}
+.formulario{width:400px;margin:50px auto;border:2px solid black;padding:20px;background:white;}
+h2{text-align:left;}
+label{display:block;margin-top:10px;font-weight:bold;}
+input,textarea,select{width:100%;padding:5px;margin-top:5px;}
+textarea{height:100px;resize:none;}
+.boton{text-align:center;margin-top:20px;}
+button{padding:10px 25px;border-radius:20px;border:1px solid black;background:white;cursor:pointer;font-weight:bold;}
+button:hover{background:#e6e6e6;}
+</style>
+
+</head>
+<body>
+
+<div class="formulario">
+<h2>INSCRIPCIÓN DE PACIENTES</h2>
+
+<form enctype="multipart/form-data">
+
+<fieldset>
+<legend>Datos Personales</legend>
+
+<label>Nombre:</label>
+<input type="text" required>
+
+<label>Fecha de Nacimiento:</label>
+<input type="date" required>
+
+<label>DNI:</label>
+<input type="text" pattern="[0-9]{8}" required placeholder="8 dígitos">
+
+<label>Teléfono:</label>
+<input type="tel" required>
+
+</fieldset>
+
+<fieldset>
+<legend>Historial Médico</legend>
+<textarea></textarea>
+</fieldset>
+
+<fieldset>
+<legend>Documentación</legend>
+<input type="file" accept=".jpg,.png">
+</fieldset>
+
+<div class="boton">
+<button type="submit">REGISTRAR</button>
+</div>
+
+</form>
+</div>
+
+</body>
+</html>

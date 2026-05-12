@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Proyecto 6 - Incidencias</title>
+
+<style>
+body{font-family:Arial;background:#f2f2f2;}
+.formulario{width:400px;margin:50px auto;border:2px solid black;padding:20px;background:white;}
+h2{text-align:left;}
+label{display:block;margin-top:10px;font-weight:bold;}
+input,textarea{width:100%;padding:5px;margin-top:5px;}
+textarea{height:100px;resize:none;}
+.boton{text-align:center;margin-top:20px;}
+button{padding:10px 25px;border-radius:20px;border:1px solid black;background:white;cursor:pointer;font-weight:bold;}
+button:hover{background:#e6e6e6;}
+</style>
+
+</head>
+<body>
+
+<div class="formulario">
+<h2>REPORTE DE INCIDENCIAS</h2>
+
+<form enctype="multipart/form-data">
+
+<label>Buscar Equipo:</label>
+<input type="search">
+
+<label>Descripción:</label>
+<textarea required></textarea>
+
+<label>Adjuntar Imagen:</label>
+<input type="file" accept=".jpg,.png" required>
+
+<div class="boton">
+<button type="submit">ENVIAR REPORTE</button>
+</div>
+
+</form>
+</div>
+
+</body>
+</html>
